@@ -1,0 +1,29 @@
+{
+    "name":  "kenorafashion-server",
+    "version":  "1.0.0",
+    "private":  true,
+    "type":  "module",
+    "scripts":  {
+                    "dev":  "tsx watch src/server.ts",
+                    "build":  "tsc",
+                    "start":  "node dist/server.js",
+                    "typecheck":  "tsc --noEmit",
+                    "test":  "npm run build \u0026\u0026 node --test tests/api.test.mjs"
+                },
+    "dependencies":  {
+                         "cors":  "latest",
+                         "dotenv":  "latest",
+                         "express":  "latest",
+                         "express-rate-limit":  "latest",
+                         "helmet":  "latest",
+                         "mongoose":  "latest",
+                         "zod":  "latest"
+                     },
+    "devDependencies":  {
+                            "@types/cors":  "latest",
+                            "@types/express":  "latest",
+                            "@types/node":  "latest",
+                            "tsx":  "latest",
+                            "typescript":  "latest"
+                        }
+}

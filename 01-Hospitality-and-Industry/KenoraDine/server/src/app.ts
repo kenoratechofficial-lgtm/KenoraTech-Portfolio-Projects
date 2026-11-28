@@ -1,0 +1,20 @@
+import express from 'express';
+import cors from 'cors';
+import helmet from 'helmet';
+import rateLimit from 'express-rate-limit';
+import reservations from './routes/reservations.js';
+import health from './routes/health.js';
+const app = express();
+app.use(helmet());
+app.use(cors({ origin: process.env.CLIENT_URL?.split(',') ?? 'http://localhost:5173' }));
+app.use(express.json({ limit: '20kb' }));
+app.use('/api/v1', rateLimit({ windowMs: 15 * 60 * 1000, limit: 120, standardHeaders: true, legacyHeaders: false }));
+app.use('/api/v1/health', health);
+app.use('/api/v1/reservations', reservations);
+app.use((_req, res) => res.status(404).json({ error: { message: 'Route not found' } }));
+app.use((error: unknown, _req: express.Request, res: express.Response, _next: express.NextFunction) => {
+  if (error && typeof error === 'object' && 'issues' in error) return res.status(400).json({ error: { message: 'Invalid request', details: (error as { issues: unknown }).issues } });
+  console.error(error);
+  return res.status(500).json({ error: { message: 'Something went wrong' } });
+});
+export default app;

@@ -1,0 +1,207 @@
+﻿{
+    "$schema":  "https://openapi.vercel.sh/vercel.json",
+    "buildCommand":  "npm run build:vercel",
+    "outputDirectory":  "dist",
+    "rewrites":  [
+                     {
+                         "destination":  "/kenora-academy/index.html",
+                         "source":  "/kenora-academy"
+                     },
+                     {
+                         "destination":  "/kenora-academy/index.html",
+                         "source":  "/kenora-academy/:path*"
+                     },
+                     {
+                         "destination":  "/kenora-dine/index.html",
+                         "source":  "/kenora-dine"
+                     },
+                     {
+                         "destination":  "/kenora-dine/index.html",
+                         "source":  "/kenora-dine/:path*"
+                     },
+                     {
+                         "destination":  "/kenora-estates/index.html",
+                         "source":  "/kenora-estates"
+                     },
+                     {
+                         "destination":  "/kenora-estates/index.html",
+                         "source":  "/kenora-estates/:path*"
+                     },
+                     {
+                         "destination":  "/kenora-industrial/index.html",
+                         "source":  "/kenora-industrial"
+                     },
+                     {
+                         "destination":  "/kenora-industrial/index.html",
+                         "source":  "/kenora-industrial/:path*"
+                     },
+                     {
+                         "destination":  "/kenora-stay/index.html",
+                         "source":  "/kenora-stay"
+                     },
+                     {
+                         "destination":  "/kenora-stay/index.html",
+                         "source":  "/kenora-stay/:path*"
+                     },
+                     {
+                         "destination":  "/kenora-events/index.html",
+                         "source":  "/kenora-events"
+                     },
+                     {
+                         "destination":  "/kenora-events/index.html",
+                         "source":  "/kenora-events/:path*"
+                     },
+                     {
+                         "destination":  "/kenora-growth/index.html",
+                         "source":  "/kenora-growth"
+                     },
+                     {
+                         "destination":  "/kenora-growth/index.html",
+                         "source":  "/kenora-growth/:path*"
+                     },
+                     {
+                         "destination":  "/kenora-launch/index.html",
+                         "source":  "/kenora-launch"
+                     },
+                     {
+                         "destination":  "/kenora-launch/index.html",
+                         "source":  "/kenora-launch/:path*"
+                     },
+                     {
+                         "destination":  "/kenora-learn/index.html",
+                         "source":  "/kenora-learn"
+                     },
+                     {
+                         "destination":  "/kenora-learn/index.html",
+                         "source":  "/kenora-learn/:path*"
+                     },
+                     {
+                         "destination":  "/kenora-product-launch/index.html",
+                         "source":  "/kenora-product-launch"
+                     },
+                     {
+                         "destination":  "/kenora-product-launch/index.html",
+                         "source":  "/kenora-product-launch/:path*"
+                     },
+                     {
+                         "destination":  "/kenora-electro/index.html",
+                         "source":  "/kenora-electro"
+                     },
+                     {
+                         "destination":  "/kenora-electro/index.html",
+                         "source":  "/kenora-electro/:path*"
+                     },
+                     {
+                         "destination":  "/kenora-fashion/index.html",
+                         "source":  "/kenora-fashion"
+                     },
+                     {
+                         "destination":  "/kenora-fashion/index.html",
+                         "source":  "/kenora-fashion/:path*"
+                     },
+                     {
+                         "destination":  "/kenora-home/index.html",
+                         "source":  "/kenora-home"
+                     },
+                     {
+                         "destination":  "/kenora-home/index.html",
+                         "source":  "/kenora-home/:path*"
+                     },
+                     {
+                         "destination":  "/kenora-mart/index.html",
+                         "source":  "/kenora-mart"
+                     },
+                     {
+                         "destination":  "/kenora-mart/index.html",
+                         "source":  "/kenora-mart/:path*"
+                     },
+                     {
+                         "destination":  "/kenora-trade-catalog/index.html",
+                         "source":  "/kenora-trade-catalog"
+                     },
+                     {
+                         "destination":  "/kenora-trade-catalog/index.html",
+                         "source":  "/kenora-trade-catalog/:path*"
+                     },
+                     {
+                         "destination":  "/kenora-campus/index.html",
+                         "source":  "/kenora-campus"
+                     },
+                     {
+                         "destination":  "/kenora-campus/index.html",
+                         "source":  "/kenora-campus/:path*"
+                     },
+                     {
+                         "destination":  "/kenora-care/index.html",
+                         "source":  "/kenora-care"
+                     },
+                     {
+                         "destination":  "/kenora-care/index.html",
+                         "source":  "/kenora-care/:path*"
+                     },
+                     {
+                         "destination":  "/kenora-crm/index.html",
+                         "source":  "/kenora-crm"
+                     },
+                     {
+                         "destination":  "/kenora-crm/index.html",
+                         "source":  "/kenora-crm/:path*"
+                     },
+                     {
+                         "destination":  "/kenora-projects/index.html",
+                         "source":  "/kenora-projects"
+                     },
+                     {
+                         "destination":  "/kenora-projects/index.html",
+                         "source":  "/kenora-projects/:path*"
+                     },
+                     {
+                         "destination":  "/kenora-stock/index.html",
+                         "source":  "/kenora-stock"
+                     },
+                     {
+                         "destination":  "/kenora-stock/index.html",
+                         "source":  "/kenora-stock/:path*"
+                     },
+                     {
+                         "destination":  "/kenora-backup/index.html",
+                         "source":  "/kenora-backup"
+                     },
+                     {
+                         "destination":  "/kenora-backup/index.html",
+                         "source":  "/kenora-backup/:path*"
+                     },
+                     {
+                         "destination":  "/kenora-pulse/index.html",
+                         "source":  "/kenora-pulse"
+                     },
+                     {
+                         "destination":  "/kenora-pulse/index.html",
+                         "source":  "/kenora-pulse/:path*"
+                     },
+                     {
+                         "destination":  "/kenora-secure/index.html",
+                         "source":  "/kenora-secure"
+                     },
+                     {
+                         "destination":  "/kenora-secure/index.html",
+                         "source":  "/kenora-secure/:path*"
+                     },
+                     {
+                         "destination":  "/kenora-speed/index.html",
+                         "source":  "/kenora-speed"
+                     },
+                     {
+                         "destination":  "/kenora-speed/index.html",
+                         "source":  "/kenora-speed/:path*"
+                     },
+                     {
+                         "destination":  "/kenora-support/index.html",
+                         "source":  "/kenora-support"
+                     },
+                     {
+                         "destination":  "/kenora-support/index.html",
+                         "source":  "/kenora-support/:path*"
+                     }
+                 ]
+}

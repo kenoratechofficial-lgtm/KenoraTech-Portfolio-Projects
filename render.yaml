@@ -1,0 +1,281 @@
+﻿# Render Blueprint: one API web service per project.
+# All services use the existing Render environment group kenora-shared-settings.
+# Create it once with MONGODB_URI and CLIENT_URL before syncing this Blueprint.
+# Free instances are intended for demos; see DEPLOYMENT.md for limits.
+services:
+  - type: web
+    name: kenora-academy-api
+    runtime: node
+    plan: free
+    rootDir: 01-Hospitality-and-Industry/KenoraAcademy/server
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - fromGroup: kenora-shared-settings
+  - type: web
+    name: kenora-dine-api
+    runtime: node
+    plan: free
+    rootDir: 01-Hospitality-and-Industry/KenoraDine/server
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - fromGroup: kenora-shared-settings
+  - type: web
+    name: kenora-estates-api
+    runtime: node
+    plan: free
+    rootDir: 01-Hospitality-and-Industry/KenoraEstates/server
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - fromGroup: kenora-shared-settings
+  - type: web
+    name: kenora-industrial-api
+    runtime: node
+    plan: free
+    rootDir: 01-Hospitality-and-Industry/KenoraIndustrial/server
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - fromGroup: kenora-shared-settings
+  - type: web
+    name: kenora-stay-api
+    runtime: node
+    plan: free
+    rootDir: 01-Hospitality-and-Industry/KenoraStay/server
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - fromGroup: kenora-shared-settings
+  - type: web
+    name: kenora-events-api
+    runtime: node
+    plan: free
+    rootDir: 02-Growth-and-Launch/KenoraEvents/server
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - fromGroup: kenora-shared-settings
+  - type: web
+    name: kenora-growth-api
+    runtime: node
+    plan: free
+    rootDir: 02-Growth-and-Launch/KenoraGrowth/server
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - fromGroup: kenora-shared-settings
+  - type: web
+    name: kenora-launch-api
+    runtime: node
+    plan: free
+    rootDir: 02-Growth-and-Launch/KenoraLaunch/server
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - fromGroup: kenora-shared-settings
+  - type: web
+    name: kenora-learn-api
+    runtime: node
+    plan: free
+    rootDir: 02-Growth-and-Launch/KenoraLearn/server
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - fromGroup: kenora-shared-settings
+  - type: web
+    name: kenora-product-launch-api
+    runtime: node
+    plan: free
+    rootDir: 02-Growth-and-Launch/KenoraProductLaunch/server
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - fromGroup: kenora-shared-settings
+  - type: web
+    name: kenora-electro-api
+    runtime: node
+    plan: free
+    rootDir: 03-Commerce/KenoraElectro/server
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - fromGroup: kenora-shared-settings
+  - type: web
+    name: kenora-fashion-api
+    runtime: node
+    plan: free
+    rootDir: 03-Commerce/KenoraFashion/server
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - fromGroup: kenora-shared-settings
+  - type: web
+    name: kenora-home-api
+    runtime: node
+    plan: free
+    rootDir: 03-Commerce/KenoraHome/server
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - fromGroup: kenora-shared-settings
+  - type: web
+    name: kenora-mart-api
+    runtime: node
+    plan: free
+    rootDir: 03-Commerce/KenoraMart/server
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - fromGroup: kenora-shared-settings
+  - type: web
+    name: kenora-trade-catalog-api
+    runtime: node
+    plan: free
+    rootDir: 03-Commerce/KenoraTradeCatalog/server
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - fromGroup: kenora-shared-settings
+  - type: web
+    name: kenora-campus-api
+    runtime: node
+    plan: free
+    rootDir: 04-Operations-and-Management/KenoraCampus/server
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - fromGroup: kenora-shared-settings
+  - type: web
+    name: kenora-care-api
+    runtime: node
+    plan: free
+    rootDir: 04-Operations-and-Management/KenoraCare/server
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - fromGroup: kenora-shared-settings
+  - type: web
+    name: kenora-crm-api
+    runtime: node
+    plan: free
+    rootDir: 04-Operations-and-Management/KenoraCRM/server
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - fromGroup: kenora-shared-settings
+  - type: web
+    name: kenora-projects-api
+    runtime: node
+    plan: free
+    rootDir: 04-Operations-and-Management/KenoraProjects/server
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - fromGroup: kenora-shared-settings
+  - type: web
+    name: kenora-stock-api
+    runtime: node
+    plan: free
+    rootDir: 04-Operations-and-Management/KenoraStock/server
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - fromGroup: kenora-shared-settings
+  - type: web
+    name: kenora-backup-api
+    runtime: node
+    plan: free
+    rootDir: 05-Technology-and-Support/KenoraBackup/server
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - fromGroup: kenora-shared-settings
+  - type: web
+    name: kenora-pulse-api
+    runtime: node
+    plan: free
+    rootDir: 05-Technology-and-Support/KenoraPulse/server
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - fromGroup: kenora-shared-settings
+  - type: web
+    name: kenora-secure-api
+    runtime: node
+    plan: free
+    rootDir: 05-Technology-and-Support/KenoraSecure/server
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - fromGroup: kenora-shared-settings
+  - type: web
+    name: kenora-speed-api
+    runtime: node
+    plan: free
+    rootDir: 05-Technology-and-Support/KenoraSpeed/server
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - fromGroup: kenora-shared-settings
+  - type: web
+    name: kenora-support-api
+    runtime: node
+    plan: free
+    rootDir: 05-Technology-and-Support/KenoraSupport/server
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - fromGroup: kenora-shared-settings
+

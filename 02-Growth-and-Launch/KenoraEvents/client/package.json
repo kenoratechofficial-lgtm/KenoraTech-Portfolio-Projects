@@ -1,0 +1,23 @@
+{
+    "name":  "kenoraevents-client",
+    "private":  true,
+    "version":  "1.0.0",
+    "type":  "module",
+    "scripts":  {
+                    "dev":  "vite",
+                    "build":  "tsc -b \u0026\u0026 vite build",
+                    "typecheck":  "tsc --noEmit"
+                },
+    "dependencies":  {
+                         "@vitejs/plugin-react":  "latest",
+                         "vite":  "latest",
+                         "typescript":  "latest",
+                         "react":  "^19.0.0",
+                         "react-dom":  "^19.0.0",
+                         "lucide-react":  "latest"
+                     },
+    "devDependencies":  {
+                            "@types/react":  "^19.0.0",
+                            "@types/react-dom":  "^19.0.0"
+                        }
+}
