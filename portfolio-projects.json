@@ -1,0 +1,802 @@
+[
+  {
+    "slug": "kenoradine",
+    "name": "KenoraDine",
+    "category": "Restaurant and hospitality",
+    "categoryFolder": "01-Hospitality-and-Industry",
+    "description": "A neighbourhood restaurant experience for seasonal menu browsing and reservation requests.",
+    "features": [
+      "Good food. Better together.",
+      "Seasonal menu: Menu browsing, Basket demo, Reservations",
+      "Search and filter sample records",
+      "Submit validated requests through the project API"
+    ],
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Express",
+      "Mongoose",
+      "MongoDB",
+      "Zod"
+    ],
+    "localUrl": "http://localhost:5173/",
+    "localApiUrl": "http://localhost:5101/api/v1",
+    "deploymentUrl": null,
+    "status": "Local demo verified; production work remains",
+    "screenshots": [
+      "Desktop landing and primary workflow",
+      "Mobile responsive layout",
+      "Submitted request success state"
+    ],
+    "demoAccess": "No login. Run start-demo.ps1 -ProjectName KenoraDine from the collection root. MongoDB is optional for a demo; without it, submitted data is temporary."
+  },
+  {
+    "slug": "kenoraindustrial",
+    "name": "KenoraIndustrial",
+    "category": "Industrial",
+    "categoryFolder": "01-Hospitality-and-Industry",
+    "description": "Tell us about your facility, fabrication or maintenance requirements.",
+    "features": [
+      "Request a consultation",
+      "Operations: Plant assessment, Custom fabrication, Preventive maintenance",
+      "Search and filter sample records",
+      "Submit validated requests through the project API"
+    ],
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Express",
+      "Mongoose",
+      "MongoDB",
+      "Zod"
+    ],
+    "localUrl": "http://localhost:5174/",
+    "localApiUrl": "http://localhost:5102/api/v1",
+    "deploymentUrl": null,
+    "status": "Local demo verified; production work remains",
+    "screenshots": [
+      "Desktop landing and primary workflow",
+      "Mobile responsive layout",
+      "Submitted request success state"
+    ],
+    "demoAccess": "No login. Run start-demo.ps1 -ProjectName KenoraIndustrial from the collection root. MongoDB is optional for a demo; without it, submitted data is temporary."
+  },
+  {
+    "slug": "kenoraestates",
+    "name": "KenoraEstates",
+    "category": "Real estate",
+    "categoryFolder": "01-Hospitality-and-Industry",
+    "description": "Explore considered homes and book a private viewing.",
+    "features": [
+      "Find a place that feels like yours",
+      "Properties: The Alder House, Cedar Ridge Loft, Lakeview Residence",
+      "Search and filter sample records",
+      "Submit validated requests through the project API"
+    ],
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Express",
+      "Mongoose",
+      "MongoDB",
+      "Zod"
+    ],
+    "localUrl": "http://localhost:5175/",
+    "localApiUrl": "http://localhost:5103/api/v1",
+    "deploymentUrl": null,
+    "status": "Local demo verified; production work remains",
+    "screenshots": [
+      "Desktop landing and primary workflow",
+      "Mobile responsive layout",
+      "Submitted request success state"
+    ],
+    "demoAccess": "No login. Run start-demo.ps1 -ProjectName KenoraEstates from the collection root. MongoDB is optional for a demo; without it, submitted data is temporary."
+  },
+  {
+    "slug": "kenoraacademy",
+    "name": "KenoraAcademy",
+    "category": "Education",
+    "categoryFolder": "01-Hospitality-and-Industry",
+    "description": "Practical programs for curious minds and ambitious careers.",
+    "features": [
+      "Learn with people who build",
+      "Programs: Product design foundations, Full stack development, Data storytelling",
+      "Search and filter sample records",
+      "Submit validated requests through the project API"
+    ],
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Express",
+      "Mongoose",
+      "MongoDB",
+      "Zod"
+    ],
+    "localUrl": "http://localhost:5176/",
+    "localApiUrl": "http://localhost:5104/api/v1",
+    "deploymentUrl": null,
+    "status": "Local demo verified; production work remains",
+    "screenshots": [
+      "Desktop landing and primary workflow",
+      "Mobile responsive layout",
+      "Submitted request success state"
+    ],
+    "demoAccess": "No login. Run start-demo.ps1 -ProjectName KenoraAcademy from the collection root. MongoDB is optional for a demo; without it, submitted data is temporary."
+  },
+  {
+    "slug": "kenorastay",
+    "name": "KenoraStay",
+    "category": "Hospitality",
+    "categoryFolder": "01-Hospitality-and-Industry",
+    "description": "Find a thoughtful room for your next little escape.",
+    "features": [
+      "Stay somewhere worth slowing down",
+      "Stays: The Garden Suite, Harbour House, The Hideaway",
+      "Search and filter sample records",
+      "Submit validated requests through the project API"
+    ],
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Express",
+      "Mongoose",
+      "MongoDB",
+      "Zod"
+    ],
+    "localUrl": "http://localhost:5177/",
+    "localApiUrl": "http://localhost:5105/api/v1",
+    "deploymentUrl": null,
+    "status": "Local demo verified; production work remains",
+    "screenshots": [
+      "Desktop landing and primary workflow",
+      "Mobile responsive layout",
+      "Submitted request success state"
+    ],
+    "demoAccess": "No login. Run start-demo.ps1 -ProjectName KenoraStay from the collection root. MongoDB is optional for a demo; without it, submitted data is temporary."
+  },
+  {
+    "slug": "kenoralaunch",
+    "name": "KenoraLaunch",
+    "category": "SaaS",
+    "categoryFolder": "02-Growth-and-Launch",
+    "description": "A focused workspace for teams turning plans into momentum.",
+    "features": [
+      "Bring your next big idea to life",
+      "Capabilities: Launch planning, Team workspace, Progress insights",
+      "Search and filter sample records",
+      "Submit validated requests through the project API"
+    ],
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Express",
+      "Mongoose",
+      "MongoDB",
+      "Zod"
+    ],
+    "localUrl": "http://localhost:5178/",
+    "localApiUrl": "http://localhost:5106/api/v1",
+    "deploymentUrl": null,
+    "status": "Local demo verified; production work remains",
+    "screenshots": [
+      "Desktop landing and primary workflow",
+      "Mobile responsive layout",
+      "Submitted request success state"
+    ],
+    "demoAccess": "No login. Run start-demo.ps1 -ProjectName KenoraLaunch from the collection root. MongoDB is optional for a demo; without it, submitted data is temporary."
+  },
+  {
+    "slug": "kenoralearn",
+    "name": "KenoraLearn",
+    "category": "Online learning",
+    "categoryFolder": "02-Growth-and-Launch",
+    "description": "Small, focused lessons help you build skills that stick.",
+    "features": [
+      "Make learning part of your day",
+      "Learning paths: Writing that works, Design systems, simply, Build your first API",
+      "Search and filter sample records",
+      "Submit validated requests through the project API"
+    ],
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Express",
+      "Mongoose",
+      "MongoDB",
+      "Zod"
+    ],
+    "localUrl": "http://localhost:5179/",
+    "localApiUrl": "http://localhost:5107/api/v1",
+    "deploymentUrl": null,
+    "status": "Local demo verified; production work remains",
+    "screenshots": [
+      "Desktop landing and primary workflow",
+      "Mobile responsive layout",
+      "Submitted request success state"
+    ],
+    "demoAccess": "No login. Run start-demo.ps1 -ProjectName KenoraLearn from the collection root. MongoDB is optional for a demo; without it, submitted data is temporary."
+  },
+  {
+    "slug": "kenoraproductlaunch",
+    "name": "KenoraProductLaunch",
+    "category": "Product marketing",
+    "categoryFolder": "02-Growth-and-Launch",
+    "description": "A clear product story, a waitlist that grows, and a launch plan you can trust.",
+    "features": [
+      "Your next launch starts here",
+      "Launch toolkit: A clear launch plan, Early access list, Launch day checklist",
+      "Search and filter sample records",
+      "Submit validated requests through the project API"
+    ],
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Express",
+      "Mongoose",
+      "MongoDB",
+      "Zod"
+    ],
+    "localUrl": "http://localhost:5180/",
+    "localApiUrl": "http://localhost:5108/api/v1",
+    "deploymentUrl": null,
+    "status": "Local demo verified; production work remains",
+    "screenshots": [
+      "Desktop landing and primary workflow",
+      "Mobile responsive layout",
+      "Submitted request success state"
+    ],
+    "demoAccess": "No login. Run start-demo.ps1 -ProjectName KenoraProductLaunch from the collection root. MongoDB is optional for a demo; without it, submitted data is temporary."
+  },
+  {
+    "slug": "kenoraevents",
+    "name": "KenoraEvents",
+    "category": "Events",
+    "categoryFolder": "02-Growth-and-Launch",
+    "description": "Discover upcoming experiences and save your place.",
+    "features": [
+      "Good people. Worthwhile gatherings.",
+      "Upcoming events: Designing for everyone, The Founders Table, Summer Sounds",
+      "Search and filter sample records",
+      "Submit validated requests through the project API"
+    ],
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Express",
+      "Mongoose",
+      "MongoDB",
+      "Zod"
+    ],
+    "localUrl": "http://localhost:5181/",
+    "localApiUrl": "http://localhost:5109/api/v1",
+    "deploymentUrl": null,
+    "status": "Local demo verified; production work remains",
+    "screenshots": [
+      "Desktop landing and primary workflow",
+      "Mobile responsive layout",
+      "Submitted request success state"
+    ],
+    "demoAccess": "No login. Run start-demo.ps1 -ProjectName KenoraEvents from the collection root. MongoDB is optional for a demo; without it, submitted data is temporary."
+  },
+  {
+    "slug": "kenoragrowth",
+    "name": "KenoraGrowth",
+    "category": "Marketing",
+    "categoryFolder": "02-Growth-and-Launch",
+    "description": "Plan, test and learn with a clearer view of your customer journey.",
+    "features": [
+      "Make growth feel less like guesswork",
+      "Growth services: Acquisition audit, Lifecycle strategy, Campaign planning",
+      "Search and filter sample records",
+      "Submit validated requests through the project API"
+    ],
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Express",
+      "Mongoose",
+      "MongoDB",
+      "Zod"
+    ],
+    "localUrl": "http://localhost:5182/",
+    "localApiUrl": "http://localhost:5110/api/v1",
+    "deploymentUrl": null,
+    "status": "Local demo verified; production work remains",
+    "screenshots": [
+      "Desktop landing and primary workflow",
+      "Mobile responsive layout",
+      "Submitted request success state"
+    ],
+    "demoAccess": "No login. Run start-demo.ps1 -ProjectName KenoraGrowth from the collection root. MongoDB is optional for a demo; without it, submitted data is temporary."
+  },
+  {
+    "slug": "kenorafashion",
+    "name": "KenoraFashion",
+    "category": "Fashion ecommerce",
+    "categoryFolder": "03-Commerce",
+    "description": "Thoughtful layers, easy silhouettes, made to be worn on repeat.",
+    "features": [
+      "Pieces with a point of view",
+      "Shop collection: The Sunday knit, Everyday overshirt, Studio tote",
+      "Search and filter sample records",
+      "Submit validated requests through the project API"
+    ],
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Express",
+      "Mongoose",
+      "MongoDB",
+      "Zod"
+    ],
+    "localUrl": "http://localhost:5183/",
+    "localApiUrl": "http://localhost:5111/api/v1",
+    "deploymentUrl": null,
+    "status": "Local demo verified; production work remains",
+    "screenshots": [
+      "Desktop landing and primary workflow",
+      "Mobile responsive layout",
+      "Submitted request success state"
+    ],
+    "demoAccess": "No login. Run start-demo.ps1 -ProjectName KenoraFashion from the collection root. MongoDB is optional for a demo; without it, submitted data is temporary."
+  },
+  {
+    "slug": "kenoraelectro",
+    "name": "KenoraElectro",
+    "category": "Electronics ecommerce",
+    "categoryFolder": "03-Commerce",
+    "description": "Find the devices and details that make your setup work harder.",
+    "features": [
+      "Good tech. Better everyday.",
+      "Featured gear: Studio headphones, Pocket projector, Wireless desk hub",
+      "Search and filter sample records",
+      "Submit validated requests through the project API"
+    ],
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Express",
+      "Mongoose",
+      "MongoDB",
+      "Zod"
+    ],
+    "localUrl": "http://localhost:5184/",
+    "localApiUrl": "http://localhost:5112/api/v1",
+    "deploymentUrl": null,
+    "status": "Local demo verified; production work remains",
+    "screenshots": [
+      "Desktop landing and primary workflow",
+      "Mobile responsive layout",
+      "Submitted request success state"
+    ],
+    "demoAccess": "No login. Run start-demo.ps1 -ProjectName KenoraElectro from the collection root. MongoDB is optional for a demo; without it, submitted data is temporary."
+  },
+  {
+    "slug": "kenoratradecatalog",
+    "name": "KenoraTradeCatalog",
+    "category": "B2B trade catalog",
+    "categoryFolder": "03-Commerce",
+    "description": "Browse trade-ready products and send a quote request to our team.",
+    "features": [
+      "The right supplies, ready to ship",
+      "Trade essentials: Pro grade fasteners, Industrial cable reel, Safety kit 24-piece",
+      "Search and filter sample records",
+      "Submit validated requests through the project API"
+    ],
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Express",
+      "Mongoose",
+      "MongoDB",
+      "Zod"
+    ],
+    "localUrl": "http://localhost:5185/",
+    "localApiUrl": "http://localhost:5113/api/v1",
+    "deploymentUrl": null,
+    "status": "Local demo verified; production work remains",
+    "screenshots": [
+      "Desktop landing and primary workflow",
+      "Mobile responsive layout",
+      "Submitted request success state"
+    ],
+    "demoAccess": "No login. Run start-demo.ps1 -ProjectName KenoraTradeCatalog from the collection root. MongoDB is optional for a demo; without it, submitted data is temporary."
+  },
+  {
+    "slug": "kenoramart",
+    "name": "KenoraMart",
+    "category": "Grocery ecommerce",
+    "categoryFolder": "03-Commerce",
+    "description": "Make a little more room for good food and easy meals.",
+    "features": [
+      "Fresh picks for the week ahead",
+      "This week: Market greens box, Pantry essentials, Sunday brunch pack",
+      "Search and filter sample records",
+      "Submit validated requests through the project API"
+    ],
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Express",
+      "Mongoose",
+      "MongoDB",
+      "Zod"
+    ],
+    "localUrl": "http://localhost:5186/",
+    "localApiUrl": "http://localhost:5114/api/v1",
+    "deploymentUrl": null,
+    "status": "Local demo verified; production work remains",
+    "screenshots": [
+      "Desktop landing and primary workflow",
+      "Mobile responsive layout",
+      "Submitted request success state"
+    ],
+    "demoAccess": "No login. Run start-demo.ps1 -ProjectName KenoraMart from the collection root. MongoDB is optional for a demo; without it, submitted data is temporary."
+  },
+  {
+    "slug": "kenorahome",
+    "name": "KenoraHome",
+    "category": "Home services",
+    "categoryFolder": "03-Commerce",
+    "description": "Book trusted help for the thoughtful details and the bigger projects.",
+    "features": [
+      "Make home work beautifully",
+      "Home services: Interior refresh, Repairs & maintenance, Move-in setup",
+      "Search and filter sample records",
+      "Submit validated requests through the project API"
+    ],
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Express",
+      "Mongoose",
+      "MongoDB",
+      "Zod"
+    ],
+    "localUrl": "http://localhost:5187/",
+    "localApiUrl": "http://localhost:5115/api/v1",
+    "deploymentUrl": null,
+    "status": "Local demo verified; production work remains",
+    "screenshots": [
+      "Desktop landing and primary workflow",
+      "Mobile responsive layout",
+      "Submitted request success state"
+    ],
+    "demoAccess": "No login. Run start-demo.ps1 -ProjectName KenoraHome from the collection root. MongoDB is optional for a demo; without it, submitted data is temporary."
+  },
+  {
+    "slug": "kenoracrm",
+    "name": "KenoraCRM",
+    "category": "Customer relationship management",
+    "categoryFolder": "04-Operations-and-Management",
+    "description": "Keep conversations moving and turn follow-ups into meaningful progress.",
+    "features": [
+      "A clearer view of every relationship",
+      "Pipeline: Mina Patel, Northstar Studio, Cedar Works",
+      "Search and filter sample records",
+      "Submit validated requests through the project API"
+    ],
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Express",
+      "Mongoose",
+      "MongoDB",
+      "Zod"
+    ],
+    "localUrl": "http://localhost:5188/",
+    "localApiUrl": "http://localhost:5116/api/v1",
+    "deploymentUrl": null,
+    "status": "Local demo verified; production work remains",
+    "screenshots": [
+      "Desktop landing and primary workflow",
+      "Mobile responsive layout",
+      "Submitted request success state"
+    ],
+    "demoAccess": "No login. Run start-demo.ps1 -ProjectName KenoraCRM from the collection root. MongoDB is optional for a demo; without it, submitted data is temporary."
+  },
+  {
+    "slug": "kenorastock",
+    "name": "KenoraStock",
+    "category": "Inventory management",
+    "categoryFolder": "04-Operations-and-Management",
+    "description": "A live-feeling view of stock levels, movements and low inventory.",
+    "features": [
+      "Know what you have. Know what to reorder.",
+      "Inventory: Desk lamp — brass, Canvas tote — large, Ceramic cup — oat",
+      "Search and filter sample records",
+      "Submit validated requests through the project API"
+    ],
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Express",
+      "Mongoose",
+      "MongoDB",
+      "Zod"
+    ],
+    "localUrl": "http://localhost:5189/",
+    "localApiUrl": "http://localhost:5117/api/v1",
+    "deploymentUrl": null,
+    "status": "Local demo verified; production work remains",
+    "screenshots": [
+      "Desktop landing and primary workflow",
+      "Mobile responsive layout",
+      "Submitted request success state"
+    ],
+    "demoAccess": "No login. Run start-demo.ps1 -ProjectName KenoraStock from the collection root. MongoDB is optional for a demo; without it, submitted data is temporary."
+  },
+  {
+    "slug": "kenoracare",
+    "name": "KenoraCare",
+    "category": "Healthcare appointments",
+    "categoryFolder": "04-Operations-and-Management",
+    "description": "Manage appointment requests and make room for the next conversation.",
+    "features": [
+      "Care that starts with listening",
+      "Appointments: Initial consultation, Wellness follow-up, Care planning",
+      "Search and filter sample records",
+      "Submit validated requests through the project API"
+    ],
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Express",
+      "Mongoose",
+      "MongoDB",
+      "Zod"
+    ],
+    "localUrl": "http://localhost:5190/",
+    "localApiUrl": "http://localhost:5118/api/v1",
+    "deploymentUrl": null,
+    "status": "Local demo verified; production work remains",
+    "screenshots": [
+      "Desktop landing and primary workflow",
+      "Mobile responsive layout",
+      "Submitted request success state"
+    ],
+    "demoAccess": "No login. Run start-demo.ps1 -ProjectName KenoraCare from the collection root. MongoDB is optional for a demo; without it, submitted data is temporary."
+  },
+  {
+    "slug": "kenoraprojects",
+    "name": "KenoraProjects",
+    "category": "Project management",
+    "categoryFolder": "04-Operations-and-Management",
+    "description": "A practical team space for work, ownership and steady progress.",
+    "features": [
+      "Make the next step easy to see",
+      "Workspaces: Website refresh, Spring campaign, Client onboarding",
+      "Search and filter sample records",
+      "Submit validated requests through the project API"
+    ],
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Express",
+      "Mongoose",
+      "MongoDB",
+      "Zod"
+    ],
+    "localUrl": "http://localhost:5191/",
+    "localApiUrl": "http://localhost:5119/api/v1",
+    "deploymentUrl": null,
+    "status": "Local demo verified; production work remains",
+    "screenshots": [
+      "Desktop landing and primary workflow",
+      "Mobile responsive layout",
+      "Submitted request success state"
+    ],
+    "demoAccess": "No login. Run start-demo.ps1 -ProjectName KenoraProjects from the collection root. MongoDB is optional for a demo; without it, submitted data is temporary."
+  },
+  {
+    "slug": "kenoracampus",
+    "name": "KenoraCampus",
+    "category": "Campus management",
+    "categoryFolder": "04-Operations-and-Management",
+    "description": "Bring student services, learning and campus updates into one view.",
+    "features": [
+      "A better rhythm for campus life",
+      "Student hub: Advising appointment, Course registration, Facilities request",
+      "Search and filter sample records",
+      "Submit validated requests through the project API"
+    ],
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Express",
+      "Mongoose",
+      "MongoDB",
+      "Zod"
+    ],
+    "localUrl": "http://localhost:5192/",
+    "localApiUrl": "http://localhost:5120/api/v1",
+    "deploymentUrl": null,
+    "status": "Local demo verified; production work remains",
+    "screenshots": [
+      "Desktop landing and primary workflow",
+      "Mobile responsive layout",
+      "Submitted request success state"
+    ],
+    "demoAccess": "No login. Run start-demo.ps1 -ProjectName KenoraCampus from the collection root. MongoDB is optional for a demo; without it, submitted data is temporary."
+  },
+  {
+    "slug": "kenorapulse",
+    "name": "KenoraPulse",
+    "category": "Service monitoring",
+    "categoryFolder": "05-Technology-and-Support",
+    "description": "A calm, clear view of availability and recent operational signals.",
+    "features": [
+      "See service health as it changes",
+      "Monitors: API Gateway, Web application, Queue processor",
+      "Search and filter sample records",
+      "Submit validated requests through the project API"
+    ],
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Express",
+      "Mongoose",
+      "MongoDB",
+      "Zod"
+    ],
+    "localUrl": "http://localhost:5193/",
+    "localApiUrl": "http://localhost:5121/api/v1",
+    "deploymentUrl": null,
+    "status": "Local demo verified; production work remains",
+    "screenshots": [
+      "Desktop landing and primary workflow",
+      "Mobile responsive layout",
+      "Submitted request success state"
+    ],
+    "demoAccess": "No login. Run start-demo.ps1 -ProjectName KenoraPulse from the collection root. MongoDB is optional for a demo; without it, submitted data is temporary."
+  },
+  {
+    "slug": "kenoraspeed",
+    "name": "KenoraSpeed",
+    "category": "Website performance",
+    "categoryFolder": "05-Technology-and-Support",
+    "description": "Run a demo speed check and track the signals that matter.",
+    "features": [
+      "A faster site feels better to everyone",
+      "Recent checks: Homepage, Product page, Checkout flow",
+      "Search and filter sample records",
+      "Submit validated requests through the project API"
+    ],
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Express",
+      "Mongoose",
+      "MongoDB",
+      "Zod"
+    ],
+    "localUrl": "http://localhost:5194/",
+    "localApiUrl": "http://localhost:5122/api/v1",
+    "deploymentUrl": null,
+    "status": "Local demo verified; production work remains",
+    "screenshots": [
+      "Desktop landing and primary workflow",
+      "Mobile responsive layout",
+      "Submitted request success state"
+    ],
+    "demoAccess": "No login. Run start-demo.ps1 -ProjectName KenoraSpeed from the collection root. MongoDB is optional for a demo; without it, submitted data is temporary."
+  },
+  {
+    "slug": "kenorasecure",
+    "name": "KenoraSecure",
+    "category": "Security reporting",
+    "categoryFolder": "05-Technology-and-Support",
+    "description": "Capture findings, assign ownership and track remediation clearly.",
+    "features": [
+      "Make security issues easier to act on",
+      "Findings: Outdated dependency, Missing security header, Access review",
+      "Search and filter sample records",
+      "Submit validated requests through the project API"
+    ],
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Express",
+      "Mongoose",
+      "MongoDB",
+      "Zod"
+    ],
+    "localUrl": "http://localhost:5195/",
+    "localApiUrl": "http://localhost:5123/api/v1",
+    "deploymentUrl": null,
+    "status": "Local demo verified; production work remains",
+    "screenshots": [
+      "Desktop landing and primary workflow",
+      "Mobile responsive layout",
+      "Submitted request success state"
+    ],
+    "demoAccess": "No login. Run start-demo.ps1 -ProjectName KenoraSecure from the collection root. MongoDB is optional for a demo; without it, submitted data is temporary."
+  },
+  {
+    "slug": "kenorabackup",
+    "name": "KenoraBackup",
+    "category": "Backup management",
+    "categoryFolder": "05-Technology-and-Support",
+    "description": "Review backup jobs and create a demonstration snapshot.",
+    "features": [
+      "Know your important work is recoverable",
+      "Backup jobs: Customer database, Media library, Project files",
+      "Search and filter sample records",
+      "Submit validated requests through the project API"
+    ],
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Express",
+      "Mongoose",
+      "MongoDB",
+      "Zod"
+    ],
+    "localUrl": "http://localhost:5196/",
+    "localApiUrl": "http://localhost:5124/api/v1",
+    "deploymentUrl": null,
+    "status": "Local demo verified; production work remains",
+    "screenshots": [
+      "Desktop landing and primary workflow",
+      "Mobile responsive layout",
+      "Submitted request success state"
+    ],
+    "demoAccess": "No login. Run start-demo.ps1 -ProjectName KenoraBackup from the collection root. MongoDB is optional for a demo; without it, submitted data is temporary."
+  },
+  {
+    "slug": "kenorasupport",
+    "name": "KenoraSupport",
+    "category": "Customer support",
+    "categoryFolder": "05-Technology-and-Support",
+    "description": "Collect requests, give them an owner and help every conversation move forward.",
+    "features": [
+      "Helpful answers, without the runaround",
+      "Ticket queue: Order status question, Account access help, Feature suggestion",
+      "Search and filter sample records",
+      "Submit validated requests through the project API"
+    ],
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Express",
+      "Mongoose",
+      "MongoDB",
+      "Zod"
+    ],
+    "localUrl": "http://localhost:5197/",
+    "localApiUrl": "http://localhost:5125/api/v1",
+    "deploymentUrl": null,
+    "status": "Local demo verified; production work remains",
+    "screenshots": [
+      "Desktop landing and primary workflow",
+      "Mobile responsive layout",
+      "Submitted request success state"
+    ],
+    "demoAccess": "No login. Run start-demo.ps1 -ProjectName KenoraSupport from the collection root. MongoDB is optional for a demo; without it, submitted data is temporary."
+  }
+]
