@@ -24,4 +24,16 @@ The launcher also installs missing client/server dependencies on first use. Use 
 
 See `PORTFOLIO_INTEGRATION.md` and `PROJECT_COMPLETION_REPORT.md` for project links and current verification status. Importable metadata is in `portfolio-projects.json`.
 
+## Build the Cloudflare portfolio demos
+
+Run this from the repository root on Windows after installing each client's dependencies:
+
+```powershell
+npm run build:cloudflare
+```
+
+Upload the contents of `cloudflare pages upload/` to Cloudflare Pages, or upload `cloudflare-pages-upload.zip`. The folder contains a portfolio index and all 25 demos in their own subfolders. Each demo has separate Home, browse/detail, activity/workspace, and contact pages; the restaurant demo has its own menu, reservation, story, and cart pages. The sample interactions save to the current visitor's browser only, so visitors do not share demo data.
+
+The Cloudflare upload is frontend-only. It does not include Node/Express servers or connect to MongoDB. The MongoDB APIs remain in each project's `server/` folder and need to be deployed and configured separately for shared persistent data. Do not put MongoDB credentials in a frontend or static upload.
+
 

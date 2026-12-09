@@ -50,4 +50,10 @@ Security baseline: no real credentials included; ignore rules cover environment 
 
 Known limitations: project record APIs use a common validated record shape tailored by resource name; several domain workflows are demonstrations and not production-ready. Online payments, staff authentication/roles, admin tools, email notifications, external integrations and deployment are incomplete where applicable. Real customer records must not be used with the in-memory demo mode. External deployment URLs and screenshots are pending.
 
+## Static Cloudflare portfolio bundle
+
+All 25 clients now have multi-page demo navigation and project-specific visual styling. The static upload is generated in `cloudflare pages upload/` and `cloudflare-pages-upload.zip`; it includes a portfolio index with links to each project. All 25 client TypeScript/Vite production builds passed when generating the bundle.
+
+This static bundle does not include the Express servers or connect to MongoDB. Its sample interactions save to each visitor's browser storage. MongoDB-backed APIs remain separately deployable in the project `server/` folders; they require a configured MongoDB connection and additional production authentication/security work before handling real data.
+
 

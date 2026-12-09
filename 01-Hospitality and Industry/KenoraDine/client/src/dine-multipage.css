@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+
+.dine-site { --d-ink:#25231f; --d-muted:#79766f; --d-paper:#f8f5ee; --d-line:#e7e1d6; --d-green:#50664d; min-height:100vh; color:var(--d-ink); background:var(--d-paper); font:400 14px/1.6 'DM Sans',sans-serif; }
+.dine-site *, .dine-site *::before, .dine-site *::after { box-sizing:border-box; }
+.dine-site button, .dine-site input, .dine-site select, .dine-site textarea { font:inherit; }
+.dine-site button { cursor:pointer; }
+.dine-header { position:sticky; z-index:20; top:0; display:grid; grid-template-columns:1fr auto 1fr; align-items:center; min-height:78px; padding:0 clamp(18px,5vw,75px); border-bottom:1px solid rgba(58,55,49,.11); background:rgba(248,245,238,.95); backdrop-filter:blur(14px); }
+.dine-brand { display:inline-flex; align-items:center; gap:9px; justify-self:start; padding:0; border:0; color:var(--d-ink); background:transparent; font:700 17px/1 'Playfair Display',serif; letter-spacing:-.04em; }
+.dine-brand > span:last-child > span { color:var(--d-green); }
+.dine-mark { display:grid; width:34px; height:34px; place-items:center; border-radius:50%; color:#fff; background:var(--d-green); }
+.dine-nav { display:flex; align-items:center; gap:clamp(16px,3vw,40px); }
+.dine-nav button { padding:9px 0; border:0; color:#716e67; background:transparent; font-size:11px; font-weight:600; }
+.dine-nav button.active, .dine-nav button:hover { color:var(--d-green); }
+.dine-actions { display:flex; justify-self:end; align-items:center; gap:10px; }
+.dine-basket, .dine-reserve-cta, .dine-dark-button, .dine-light-button, .dine-hero-link, .dine-text-link, .dine-back { display:inline-flex; align-items:center; justify-content:center; gap:8px; border:0; text-decoration:none; transition:transform .18s ease, background .18s ease; }
+.dine-basket { min-height:38px; padding:0 11px; border:1px solid var(--d-line); border-radius:2px; color:var(--d-ink); background:transparent; font-size:10px; }
+.dine-basket b { display:grid; min-width:18px; height:18px; place-items:center; border-radius:50%; color:#fff; background:var(--d-green); font-size:9px; }
+.dine-reserve-cta { min-height:39px; padding:0 14px; color:#fff; background:var(--d-green); font-size:10px; font-weight:600; }
+.dine-reserve-cta:hover, .dine-dark-button:hover { background:#3e503d; transform:translateY(-1px); }
+.dine-mobile-toggle { display:none; border:0; color:var(--d-ink); background:transparent; }
+.dine-main { width:min(100%,1500px); margin:auto; padding:0 clamp(18px,5vw,75px) 70px; }
+.dine-hero { position:relative; display:flex; min-height:min(640px,73vh); align-items:center; overflow:hidden; margin-top:20px; color:#fff; background:#30332d; }
+.dine-hero > img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.dine-hero-shade { position:absolute; inset:0; background:linear-gradient(90deg,rgba(23,25,20,.77),rgba(23,25,20,.35) 56%,rgba(23,25,20,.05)),linear-gradient(0deg,rgba(20,22,18,.24),transparent 55%); }
+.dine-hero-copy { position:relative; z-index:1; max-width:660px; padding:clamp(35px,7vw,90px); }
+.dine-eyebrow { display:inline-flex; align-items:center; gap:9px; color:var(--d-green); font-size:9px; font-weight:700; letter-spacing:.17em; text-transform:uppercase; }
+.dine-hero .dine-eyebrow { color:#e3e5db; }
+.dine-eyebrow i { width:6px; height:6px; border-radius:50%; background:#c4c88f; }
+.dine-hero h1, .dine-page-heading h1, .dine-reservation-form-wrap h1, .dine-story-page h1 { margin:20px 0 15px; font:600 clamp(48px,7vw,88px)/.98 'Playfair Display',Georgia,serif; letter-spacing:-.045em; }
+.dine-hero h1 em, .dine-intro h2 em, .dine-home-menu h2 em, .dine-home-visit h2 em, .dine-page-heading h1 em, .dine-reservation-form-wrap h1 em, .dine-story-page h1 em { color:#c7c99e; font-weight:500; }
+.dine-hero-copy > p { max-width:410px; color:rgba(255,255,255,.78); font-size:14px; }
+.dine-hero-copy > div { display:flex; flex-wrap:wrap; gap:17px; align-items:center; margin-top:25px; }
+.dine-light-button { min-height:45px; padding:0 16px; color:var(--d-ink); background:#fff; font-size:11px; font-weight:700; }
+.dine-hero-link { padding:9px 0; color:#fff; background:transparent; font-size:11px; }
+.dine-hero-number { position:absolute; right:clamp(20px,5vw,66px); bottom:28px; font-size:9px; letter-spacing:.14em; }
+.dine-intro { display:grid; grid-template-columns:70px 1fr 130px; gap:20px; align-items:start; padding:95px 4vw; }
+.dine-index { color:var(--d-green); font-size:10px; font-weight:700; }
+.dine-intro h2, .dine-home-menu h2, .dine-home-visit h2 { margin:12px 0 16px; font:500 clamp(30px,4.2vw,53px)/1.07 'Playfair Display',Georgia,serif; letter-spacing:-.035em; }
+.dine-intro h2 em, .dine-home-menu h2 em, .dine-home-visit h2 em { color:var(--d-green); }
+.dine-intro p { max-width:540px; margin:0; color:var(--d-muted); font-size:13px; line-height:1.9; }
+.dine-text-link { margin-top:19px; padding:0; color:var(--d-green); background:transparent; font-size:10px; font-weight:700; }
+.dine-stamp { display:grid; width:105px; height:105px; place-content:center; justify-self:end; border:1px solid #c5c4ac; border-radius:50%; color:var(--d-green); text-align:center; transform:rotate(8deg); }
+.dine-stamp span { font-size:7px; letter-spacing:.16em; }
+.dine-stamp b { font:600 18px/1.05 'Playfair Display',serif; }
+.dine-home-menu { padding:68px 4vw; background:#efede4; }
+.dine-home-menu h2 { margin-bottom:28px; }
+.dine-home-dishes { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+.dine-home-dishes article { display:grid; grid-template-columns:93px 1fr; gap:13px; align-items:center; }
+.dine-home-dishes img { width:93px; height:91px; object-fit:cover; }
+.dine-home-dishes article div { display:grid; gap:4px; }
+.dine-home-dishes article span { color:var(--d-green); font-size:8px; text-transform:uppercase; letter-spacing:.1em; }
+.dine-home-dishes article b { font:500 15px/1.2 'Playfair Display',serif; }
+.dine-home-dishes article small { font-size:10px; }
+.dine-home-visit { display:grid; grid-template-columns:.8fr 1.2fr; gap:7vw; align-items:center; padding:92px 4vw; }
+.dine-home-visit h2 { margin:15px 0; }
+.dine-home-visit p { color:var(--d-muted); font-size:12px; line-height:1.9; }
+.dine-home-visit > img { width:100%; height:360px; object-fit:cover; }
+.dine-dark-button { min-height:44px; padding:0 16px; color:#fff; background:var(--d-green); font-size:10px; font-weight:700; }
+.dine-menu-page { padding:80px 2vw 30px; }
+.dine-page-heading { max-width:700px; margin-bottom:30px; }
+.dine-page-heading h1, .dine-reservation-form-wrap h1, .dine-story-page h1 { margin:14px 0; color:var(--d-ink); font-size:clamp(39px,5vw,64px); }
+.dine-page-heading h1 em, .dine-reservation-form-wrap h1 em, .dine-story-page h1 em { color:var(--d-green); }
+.dine-page-heading p, .dine-reservation-form-wrap > p { color:var(--d-muted); font-size:13px; }
+.dine-filters { display:flex; flex-wrap:wrap; gap:8px; margin:35px 0 24px; }
+.dine-filters button { min-height:34px; padding:0 13px; border:1px solid #d9d5ca; border-radius:30px; color:#77746d; background:transparent; font-size:9px; }
+.dine-filters button.active, .dine-filters button:hover { border-color:var(--d-green); color:#fff; background:var(--d-green); }
+.dine-dish-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px 18px; }
+.dine-dish { min-width:0; }
+.dine-dish-photo { position:relative; height:clamp(175px,23vw,280px); overflow:hidden; background:#e9e5db; }
+.dine-dish-photo img { width:100%; height:100%; object-fit:cover; transition:transform .35s ease; }
+.dine-dish:hover img { transform:scale(1.035); }
+.dine-dish-photo > span { position:absolute; top:12px; left:12px; padding:6px 9px; color:var(--d-ink); background:var(--d-paper); font-size:8px; }
+.dine-dish-photo > button { position:absolute; right:12px; bottom:12px; display:grid; width:36px; height:36px; place-items:center; border:0; color:#fff; background:var(--d-green); }
+.dine-dish-photo > button svg { width:17px; }
+.dine-dish-heading { display:flex; justify-content:space-between; gap:8px; margin-top:13px; }
+.dine-dish-heading span { color:var(--d-green); font-size:8px; letter-spacing:.12em; text-transform:uppercase; }
+.dine-dish-heading h2 { margin:4px 0; font:500 18px/1.25 'Playfair Display',Georgia,serif; }
+.dine-dish-heading > b { padding-top:14px; font-size:11px; }
+.dine-dish > p { margin:4px 0; color:var(--d-muted); font-size:10px; }
+.dine-menu-note { margin-top:32px; color:var(--d-muted); font-size:9px; }
+.dine-reservation-page { display:grid; grid-template-columns:1fr 1fr; gap:clamp(28px,7vw,90px); align-items:center; padding:70px 2vw 35px; }
+.dine-reservation-art { position:relative; height:640px; max-height:74vh; }
+.dine-reservation-art img { width:100%; height:100%; object-fit:cover; }
+.dine-reservation-art > div { position:absolute; right:-18px; bottom:24px; display:grid; gap:5px; padding:18px 23px; color:var(--d-ink); background:var(--d-paper); }
+.dine-reservation-art > div span { font-size:8px; letter-spacing:.14em; }
+.dine-reservation-art > div b { font:500 17px/1.25 'Playfair Display',serif; }
+.dine-form { display:grid; gap:13px; margin-top:25px; }
+.dine-form label { display:grid; gap:6px; color:#5d5a54; font-size:9px; font-weight:700; }
+.dine-form input, .dine-form select, .dine-form textarea { width:100%; min-height:42px; padding:9px 11px; border:1px solid #ddd8cd; border-radius:0; outline:none; color:var(--d-ink); background:#fffdf9; font-size:11px; }
+.dine-form input:focus, .dine-form textarea:focus, .dine-form select:focus { border-color:var(--d-green); box-shadow:0 0 0 2px rgba(80,102,77,.12); }
+.dine-form-row { display:grid; grid-template-columns:1fr 1fr; gap:11px; }
+.dine-form > small { color:var(--d-muted); font-size:8px; }
+.dine-story-page { display:grid; grid-template-columns:.8fr 1.2fr; gap:8vw; align-items:center; padding:80px 3vw; }
+.dine-story-page > div > p { color:var(--d-muted); font-size:13px; line-height:1.9; }
+.dine-story-page figure { margin:0; }
+.dine-story-page figure img { width:100%; height:490px; object-fit:cover; }
+.dine-story-page figcaption { margin-top:8px; color:var(--d-muted); font-size:9px; }
+.dine-cart-page { padding:64px 2vw 35px; }
+.dine-back { margin-bottom:20px; padding:0; color:var(--d-muted); background:transparent; font-size:10px; }
+.dine-empty { display:grid; justify-items:center; gap:9px; padding:45px 16px; border:1px solid var(--d-line); text-align:center; }
+.dine-empty > svg { color:var(--d-green); }
+.dine-empty h2 { margin:0; font:500 22px 'Playfair Display',serif; }
+.dine-empty p { margin:0 0 8px; color:var(--d-muted); font-size:11px; }
+.dine-cart-layout { display:grid; grid-template-columns:1.1fr .9fr; gap:24px; align-items:start; }
+.dine-cart-lines { display:grid; gap:9px; }
+.dine-cart-lines article { display:grid; grid-template-columns:68px 1fr auto; gap:12px; align-items:center; padding:12px; border:1px solid var(--d-line); background:#fffdf9; }
+.dine-cart-lines img { width:68px; height:68px; object-fit:cover; }
+.dine-cart-lines article > div { display:grid; gap:4px; }
+.dine-cart-lines article b { font:500 14px 'Playfair Display',serif; }
+.dine-cart-lines article span { color:var(--d-muted); font-size:9px; }
+.dine-cart-lines article strong { align-self:start; font-size:10px; }
+.dine-qty { display:flex; align-items:center; gap:7px; }
+.dine-qty button { display:grid; width:22px; height:22px; place-items:center; border:1px solid var(--d-line); color:var(--d-ink); background:transparent; }
+.dine-qty span { min-width:11px; color:var(--d-ink)!important; text-align:center; }
+.dine-checkout { margin:0; padding:20px; border:1px solid var(--d-line); background:#fffdf9; }
+.dine-total { display:flex; justify-content:space-between; padding-top:12px; border-top:1px solid var(--d-line); font-size:11px; }
+.dine-total b { font-size:15px; }
+.dine-footer { display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:84px; padding:15px clamp(18px,5vw,75px); border-top:1px solid var(--d-line); color:var(--d-muted); font-size:9px; }
+.dine-footer > span:last-child { display:inline-flex; align-items:center; gap:5px; }
+.dine-toast { position:fixed; z-index:40; right:18px; bottom:18px; display:flex; align-items:center; gap:8px; max-width:min(450px,calc(100vw - 36px)); padding:12px 14px; border:1px solid var(--d-line); background:#fff; box-shadow:0 12px 35px rgba(40,35,25,.15); font-size:10px; }
+.dine-toast > svg { color:var(--d-green); }
+.dine-toast button { display:grid; width:22px; height:22px; place-items:center; margin-left:auto; border:0; color:var(--d-muted); background:transparent; }
+
+@media(max-width:850px) {
+  .dine-header { grid-template-columns:auto 1fr auto; min-height:68px; padding-inline:18px; }
+  .dine-brand { font-size:15px; }
+  .dine-mark { width:30px; height:30px; }
+  .dine-nav { gap:15px; }
+  .dine-nav button { font-size:9px; }
+  .dine-reserve-cta { min-height:35px; padding-inline:10px; font-size:9px; }
+  .dine-basket { min-height:35px; padding:0 8px; }
+  .dine-basket span { display:none; }
+  .dine-main { padding-inline:18px; }
+  .dine-home-dishes { grid-template-columns:1fr; }
+  .dine-home-dishes article { grid-template-columns:78px 1fr; }
+  .dine-home-dishes img { width:78px; height:72px; }
+  .dine-reservation-art { height:520px; }
+}
+@media(max-width:620px) {
+  .dine-header { grid-template-columns:32px 1fr auto; gap:8px; }
+  .dine-mobile-toggle { display:grid; width:32px; height:32px; place-items:center; grid-column:1; grid-row:1; }
+  .dine-mobile-toggle svg { width:18px; }
+  .dine-brand { grid-column:2; grid-row:1; justify-self:start; }
+  .dine-actions { grid-column:3; grid-row:1; }
+  .dine-nav { position:absolute; top:68px; right:0; left:0; display:none; align-items:stretch; padding:9px 18px 14px; border-bottom:1px solid var(--d-line); background:var(--d-paper); }
+  .dine-nav.is-open { display:grid; }
+  .dine-nav button { padding:10px; text-align:left; font-size:11px; }
+  .dine-reserve-cta { gap:5px; padding-inline:7px; font-size:8px; }
+  .dine-reserve-cta svg { width:12px; }
+  .dine-main { padding-inline:14px; padding-bottom:42px; }
+  .dine-hero { min-height:540px; margin-top:10px; }
+  .dine-hero-copy { padding:28px; }
+  .dine-hero h1 { font-size:56px; }
+  .dine-intro { grid-template-columns:30px 1fr; padding:60px 8px; }
+  .dine-stamp { grid-column:2; justify-self:start; width:80px; height:80px; margin-top:20px; }
+  .dine-home-menu { padding:45px 17px; }
+  .dine-home-visit { grid-template-columns:1fr; gap:22px; padding:60px 12px; }
+  .dine-home-visit > img { height:260px; }
+  .dine-menu-page, .dine-cart-page { padding:48px 0 20px; }
+  .dine-page-heading h1, .dine-reservation-form-wrap h1, .dine-story-page h1 { font-size:43px; }
+  .dine-dish-grid { grid-template-columns:1fr 1fr; gap:18px 11px; }
+  .dine-dish-photo { height:175px; }
+  .dine-dish-heading { align-items:start; }
+  .dine-dish-heading h2 { font-size:15px; }
+  .dine-dish-heading > b { font-size:10px; }
+  .dine-reservation-page { grid-template-columns:1fr; gap:28px; padding:45px 0 15px; }
+  .dine-reservation-art { height:300px; max-height:none; }
+  .dine-reservation-form-wrap { padding:0 4px; }
+  .dine-story-page { grid-template-columns:1fr; gap:25px; padding:50px 4px; }
+  .dine-story-page figure img { height:300px; }
+  .dine-cart-layout { grid-template-columns:1fr; }
+  .dine-footer { flex-wrap:wrap; min-height:72px; padding-inline:16px; font-size:8px; }
+  .dine-footer > span:nth-child(2) { order:3; width:100%; }
+}

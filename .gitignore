@@ -9,4 +9,5 @@ coverage/
 uploads/
 tmp/
 /cloudflare pages upload/
+/cloudflare-pages-upload.zip
 .demo-*.json
