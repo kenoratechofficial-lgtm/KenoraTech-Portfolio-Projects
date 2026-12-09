@@ -32,7 +32,7 @@ Run this from the repository root on Windows after installing each client's depe
 npm run build:cloudflare
 ```
 
-Upload the contents of `cloudflare pages upload/` to Cloudflare Pages, or upload `cloudflare-pages-upload.zip`. The folder contains a portfolio index and all 25 demos in their own subfolders. Each demo has separate Home, browse/detail, activity/workspace, and contact pages; the restaurant demo has its own menu, reservation, story, and cart pages. The sample interactions save to the current visitor's browser only, so visitors do not share demo data.
+Upload the contents of `cloudflare pages upload/` to Cloudflare Pages, or upload `cloudflare-pages-upload.zip`. The folder contains a portfolio index and all 25 demos in their own subfolders. Each demo has separate Home, browse/detail, activity/workspace, and contact pages; the restaurant demo has its own menu, reservation, story, and cart pages. The project home pages include bundled hero photography matched to their category; fashion, electronics, grocery, trade, property, and hotel listings include individual photos; KenoraDine has its own food photography. Subtle entrance, hover, and image animations include support for reduced-motion preferences. The sample interactions save to the current visitor's browser only, so visitors do not share demo data.
 
 The Cloudflare upload is frontend-only. It does not include Node/Express servers or connect to MongoDB. The MongoDB APIs remain in each project's `server/` folder and need to be deployed and configured separately for shared persistent data. Do not put MongoDB credentials in a frontend or static upload.
 

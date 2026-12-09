@@ -52,7 +52,7 @@ Known limitations: project record APIs use a common validated record shape tailo
 
 ## Static Cloudflare portfolio bundle
 
-All 25 clients now have multi-page demo navigation and project-specific visual styling. The static upload is generated in `cloudflare pages upload/` and `cloudflare-pages-upload.zip`; it includes a portfolio index with links to each project. All 25 client TypeScript/Vite production builds passed when generating the bundle.
+All 25 clients now have multi-page demo navigation and project-specific visual styling. The project home pages have matching, locally bundled hero photography; the fashion, electronics, grocery, trade, property, and hotel catalogs include individual item photos; KenoraDine retains its food photography. Subtle entrance, hover, and image animations respect reduced-motion preferences. The static upload is generated in `cloudflare pages upload/` and `cloudflare-pages-upload.zip`; it includes a portfolio index with links to each project. All 25 client TypeScript/Vite production builds passed when generating the bundle.
 
 This static bundle does not include the Express servers or connect to MongoDB. Its sample interactions save to each visitor's browser storage. MongoDB-backed APIs remain separately deployable in the project `server/` folders; they require a configured MongoDB connection and additional production authentication/security work before handling real data.
 
