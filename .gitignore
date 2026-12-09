@@ -8,4 +8,5 @@ coverage/
 !.env.example
 uploads/
 tmp/
+/cloudflare pages upload/
 .demo-*.json
